@@ -1,4 +1,4 @@
-![](https://github.com/sportconnectofficial/sportconnect/blob/main/otobonus.jpeg)
+# YAZILIM ÖZELLİKLERİ
 
 1.Otomatik bonus talep sistemi, Betco alt yapılı tüm sistemlerde çalışmaktadır.
 
@@ -19,3 +19,5 @@
 9.Sormak istediğiniz diğer sorunlar için teknik ekibimizle iletişime geçebilirsiniz.
 
 # BACKOFFICE ÖZELLİKLERİ
+
+# YAZILIM GÖRSELLERİ
