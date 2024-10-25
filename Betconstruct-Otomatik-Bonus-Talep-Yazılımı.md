@@ -1,8 +1,8 @@
 # YAZILIM ÖZELLİKLERİ
 
-1.Otomatik bonus talep sistemi, Betco alt yapılı tüm sistemlerde çalışmaktadır.
+1. Otomatik bonus talep sistemi, Betco alt yapılı tüm sistemlerde çalışmaktadır.
 
-2.Otomatik bonus talep sisteminde 1 kereye mahsus tüm bonuslar ve hangi şartlarda ekleneceğinin sisteme girişi sağlanır. Sisteme girilen bonustan sonra üyeleriniz bonus talep sistemine giriş yaparak kazanma hakkı olan bonusu kendi hesabına otomatik tanımlayabilir.
+2. Otomatik bonus talep sisteminde 1 kereye mahsus tüm bonuslar ve hangi şartlarda ekleneceğinin sisteme girişi sağlanır. Sisteme girilen bonustan sonra üyeleriniz bonus talep sistemine giriş yaparak kazanma hakkı olan bonusu kendi hesabına otomatik tanımlayabilir.
 
 3.Bonus tanımlamalarında fazladan bakiye, hatalı işlemler gibi durumlar olmamaktadır. Kullandığımız betco api sayesinde personelleriniz manuel bir şekilde yaptıkları bonus girme işleminin tam otomatik halidir.
 
