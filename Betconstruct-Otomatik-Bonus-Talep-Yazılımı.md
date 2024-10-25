@@ -17,3 +17,5 @@
 8.Günlük kaç bonus eklendiği, kaç red, kaç onay, vb tüm istatistikler panelde tutulup kayıt edilmektedir.
 
 9.Sormak istediğiniz diğer sorunlar için teknik ekibimizle iletişime geçebilirsiniz.
+
+# BACKOFFICE ÖZELLİKLERİ
