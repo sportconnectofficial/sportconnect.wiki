@@ -20,6 +20,10 @@
 
 # BACKOFFICE ÖZELLİKLERİ
 
+1. Tüm eklenen agent ve kapsamlı bonusları görebilirsiniz.
+2. Toplu Bonus Ekleme
+3. Bonus Ekleme Şartları vs..
+
 # YAZILIM GÖRSELLERİ
 
 * Bonus Talep Ekranı - [Görüntüle](https://google.com)
