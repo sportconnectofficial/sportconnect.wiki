@@ -1,4 +1,4 @@
-<h2> hİZMET AÇIKLAMASI </h2>
+<h2> TELEGRAM FİNANS BOTU </h2>
 Firmanızın saatlik yatırım ve çekim miktarlarının adeti ve miktarını, toplam ne kadar profit olduğu ile ilgili saat başı bilgilendirmektedir.
 
 Her gün 00:00’da gün sonu raporunu detaylı bir şekilde vermektedir.
