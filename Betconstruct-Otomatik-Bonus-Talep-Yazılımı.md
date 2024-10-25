@@ -21,3 +21,9 @@
 # BACKOFFICE ÖZELLİKLERİ
 
 # YAZILIM GÖRSELLERİ
+
+* Bonus Talep Ekranı - [Görüntüle](https://google.com)
+* Bonus Geçmişleri - [Görüntüle](https://google.com)
+* Backoffice Ana Sayfa - [Görüntüle](https://google.com)
+* Toplu Bonus Ekleme - [Görüntüle](https://google.com)
+* Eklenen Bonus Geçmişleri - [Görüntüle](https://google.com)
