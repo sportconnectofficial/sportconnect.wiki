@@ -6,4 +6,8 @@ Sitedeki toplam üye sayısı, bugün toplam yatırım, bugün toplam çekim, si
 sunmaktadır. 
 Dilerseniz bot komutlarını çalıştırarak istediğiniz zaman anlık rapor alabilirsiniz. 
 Saatlik bilgi almak için `“/rapor”,`
-detaylı günsonu raporu almak için `“=/gunsonu”` yazmanız yeterli olacaktır. Botla alakalı örnek görselden inceleyebilir, Canlı Bot demosu talep edebilirsiniz.
+detaylı günsonu raporu almak için `“=/gunsonu”` yazmanız yeterli olacaktır. 
+
+Botla alakalı örnek görselden inceleyebilir canlı kullanım videosunu izleyebilirsiniz.
+
+<h2>BOT KULLANIM VİDEOSU </h2>
