@@ -1,3 +1,5 @@
+![](https://github.com/sportconnectofficial/sportconnect/blob/main/otobonus.jpeg)
+
 1.Otomatik bonus talep sistemi, Betco alt yapılı tüm sistemlerde çalışmaktadır.
 
 2.Otomatik bonus talep sisteminde 1 kereye mahsus tüm bonuslar ve hangi şartlarda ekleneceğinin sisteme girişi sağlanır. Sisteme girilen bonustan sonra üyeleriniz bonus talep sistemine giriş yaparak kazanma hakkı olan bonusu kendi hesabına otomatik tanımlayabilir.
