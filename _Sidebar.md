@@ -1,3 +1,3 @@
-<a href="#" style="background:red;">Otomatik Bonus Talep</a>
-<a href="#" style="background:red;">Otomatik Çarkıfelek</a>
-<a href="#" style="background:red;">Telegram Finans Botu</a>
+<a href="#" style="background:red;">Otomatik Bonus Talep</a> <br />
+<a href="#" style="background:red;">Otomatik Çarkıfelek</a><br />
+<a href="#" style="background:red;">Telegram Finans Botu</a><br />
